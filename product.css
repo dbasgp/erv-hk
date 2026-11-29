@@ -158,6 +158,8 @@ body.product-page { padding-top: 0; }
   font-weight: 600;
   text-align: right;
 }
+.ph-source { margin: 22px 0 0; font-size: 13.5px; }
+.ph-source a { color: var(--primary); font-weight: 600; }
 
 /* Related */
 .ph-related { padding: 100px 0; background: #fff; }
