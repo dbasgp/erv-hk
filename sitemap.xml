@@ -2,78 +2,80 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://www.erv.hk/</loc>
+    <loc>https://erv.hk/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.00</priority>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.erv.hk/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.erv.hk/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://erv.hk/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://erv.hk/?lang=en" />
   </url>
   <!-- Fresh-air ceiling (GEC V) — flagship -->
-  <url><loc>https://www.erv.hk/products/dba-gec30v.html</loc><priority>0.95</priority></url>
-  <url><loc>https://www.erv.hk/products/dba-gec50v.html</loc><priority>0.95</priority></url>
-  <url><loc>https://www.erv.hk/products/dba-gec70v.html</loc><priority>0.90</priority></url>
-  <url><loc>https://www.erv.hk/products/dba-gec110v.html</loc><priority>0.90</priority></url>
+  <url><loc>https://erv.hk/products/dba-gec30v.html</loc><priority>0.95</priority></url>
+  <url><loc>https://erv.hk/products/dba-gec50v.html</loc><priority>0.95</priority></url>
+  <url><loc>https://erv.hk/products/dba-gec70v.html</loc><priority>0.90</priority></url>
+  <url><loc>https://erv.hk/products/dba-gec110v.html</loc><priority>0.90</priority></url>
   <!-- Climate control (THC) -->
-  <url><loc>https://www.erv.hk/products/dba-thc35.html</loc><priority>0.85</priority></url>
-  <url><loc>https://www.erv.hk/products/dba-thc50.html</loc><priority>0.85</priority></url>
-  <url><loc>https://www.erv.hk/products/dba-thc66.html</loc><priority>0.85</priority></url>
+  <url><loc>https://erv.hk/products/dba-thc35.html</loc><priority>0.85</priority></url>
+  <url><loc>https://erv.hk/products/dba-thc50.html</loc><priority>0.85</priority></url>
+  <url><loc>https://erv.hk/products/dba-thc66.html</loc><priority>0.85</priority></url>
   <!-- Ultra-thin ceiling (UTC) -->
-  <url><loc>https://www.erv.hk/products/dba-utc20.html</loc><priority>0.80</priority></url>
-  <url><loc>https://www.erv.hk/products/dba-utc68.html</loc><priority>0.85</priority></url>
-  <url><loc>https://www.erv.hk/products/dba-utc120.html</loc><priority>0.80</priority></url>
+  <url><loc>https://erv.hk/products/dba-utc20.html</loc><priority>0.80</priority></url>
+  <url><loc>https://erv.hk/products/dba-utc22.html</loc><priority>0.80</priority></url>
+  <url><loc>https://erv.hk/products/dba-utc55.html</loc><priority>0.85</priority></url>
+  <url><loc>https://erv.hk/products/dba-utc68.html</loc><priority>0.85</priority></url>
+  <url><loc>https://erv.hk/products/dba-utc120.html</loc><priority>0.80</priority></url>
   <!-- Commercial ceiling (GEC) -->
-  <url><loc>https://www.erv.hk/products/dba-gec68ld-hp.html</loc><priority>0.75</priority></url>
-  <url><loc>https://www.erv.hk/products/dba-gec145ld-hp.html</loc><priority>0.75</priority></url>
-  <url><loc>https://www.erv.hk/products/dba-gec280ld.html</loc><priority>0.70</priority></url>
-  <url><loc>https://www.erv.hk/products/dba-gec400ld.html</loc><priority>0.70</priority></url>
-  <url><loc>https://www.erv.hk/products/dba-gec550ld.html</loc><priority>0.70</priority></url>
+  <url><loc>https://erv.hk/products/dba-gec68ld-hp.html</loc><priority>0.75</priority></url>
+  <url><loc>https://erv.hk/products/dba-gec145ld-hp.html</loc><priority>0.75</priority></url>
+  <url><loc>https://erv.hk/products/dba-gec280ld.html</loc><priority>0.70</priority></url>
+  <url><loc>https://erv.hk/products/dba-gec400ld.html</loc><priority>0.70</priority></url>
+  <url><loc>https://erv.hk/products/dba-gec550ld.html</loc><priority>0.70</priority></url>
   <!-- Blog -->
   <url>
-    <loc>https://www.erv.hk/blog/</loc>
+    <loc>https://erv.hk/blog/</loc>
     <priority>0.90</priority>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.erv.hk/blog/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.erv.hk/blog/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://erv.hk/blog/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://erv.hk/blog/?lang=en" />
   </url>
   <url>
-    <loc>https://www.erv.hk/blog/ceiling-installation-hk.html</loc>
+    <loc>https://erv.hk/blog/ceiling-installation-hk.html</loc>
     <priority>0.80</priority>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.erv.hk/blog/ceiling-installation-hk.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.erv.hk/blog/ceiling-installation-hk.html?lang=en" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://erv.hk/blog/ceiling-installation-hk.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://erv.hk/blog/ceiling-installation-hk.html?lang=en" />
   </url>
   <url>
-    <loc>https://www.erv.hk/blog/fresh-air-vs-traditional-dehumidifier.html</loc>
+    <loc>https://erv.hk/blog/fresh-air-vs-traditional-dehumidifier.html</loc>
     <priority>0.80</priority>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.erv.hk/blog/fresh-air-vs-traditional-dehumidifier.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.erv.hk/blog/fresh-air-vs-traditional-dehumidifier.html?lang=en" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://erv.hk/blog/fresh-air-vs-traditional-dehumidifier.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://erv.hk/blog/fresh-air-vs-traditional-dehumidifier.html?lang=en" />
   </url>
   <url>
-    <loc>https://www.erv.hk/blog/thc-climate-control-vs-aircon.html</loc>
+    <loc>https://erv.hk/blog/thc-climate-control-vs-aircon.html</loc>
     <priority>0.80</priority>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.erv.hk/blog/thc-climate-control-vs-aircon.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.erv.hk/blog/thc-climate-control-vs-aircon.html?lang=en" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://erv.hk/blog/thc-climate-control-vs-aircon.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://erv.hk/blog/thc-climate-control-vs-aircon.html?lang=en" />
   </url>
   <url>
-    <loc>https://www.erv.hk/blog/ducting-design-hk.html</loc>
+    <loc>https://erv.hk/blog/ducting-design-hk.html</loc>
     <priority>0.80</priority>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.erv.hk/blog/ducting-design-hk.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.erv.hk/blog/ducting-design-hk.html?lang=en" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://erv.hk/blog/ducting-design-hk.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://erv.hk/blog/ducting-design-hk.html?lang=en" />
   </url>
   <url>
-    <loc>https://www.erv.hk/blog/drainage-routing-hk.html</loc>
+    <loc>https://erv.hk/blog/drainage-routing-hk.html</loc>
     <priority>0.80</priority>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.erv.hk/blog/drainage-routing-hk.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.erv.hk/blog/drainage-routing-hk.html?lang=en" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://erv.hk/blog/drainage-routing-hk.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://erv.hk/blog/drainage-routing-hk.html?lang=en" />
   </url>
   <url>
-    <loc>https://www.erv.hk/blog/sizing-hk-residential.html</loc>
+    <loc>https://erv.hk/blog/sizing-hk-residential.html</loc>
     <priority>0.80</priority>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.erv.hk/blog/sizing-hk-residential.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.erv.hk/blog/sizing-hk-residential.html?lang=en" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://erv.hk/blog/sizing-hk-residential.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://erv.hk/blog/sizing-hk-residential.html?lang=en" />
   </url>
   <url>
-    <loc>https://www.erv.hk/blog/maintenance-tropical-hk.html</loc>
+    <loc>https://erv.hk/blog/maintenance-tropical-hk.html</loc>
     <priority>0.80</priority>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://www.erv.hk/blog/maintenance-tropical-hk.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.erv.hk/blog/maintenance-tropical-hk.html?lang=en" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://erv.hk/blog/maintenance-tropical-hk.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://erv.hk/blog/maintenance-tropical-hk.html?lang=en" />
   </url>
 </urlset>

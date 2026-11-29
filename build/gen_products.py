@@ -242,18 +242,20 @@ PRODUCTS = [
         ],
         "related": ["DBA-THC50", "DBA-THC35", "DBA-GEC110V"],
     },
-    # ===== UTC (Ultra Thin Series) — 3 models, real catalog specs =====
+    # ===== UTC (Ultra Thin Series) — 5 models, dba.hk catalogue specs =====
+    # Drain pump lift is 1.4 m on every UTC model (owner decision; dba.hk still prints 1.8 m for UTC20).
     {
         "sku": "DBA-UTC20",
         "image": "ceiling-dba-utc20-1.jpg",
+        "catalogue": "https://www.dba.hk/products/dba-utc20",
         "series_eyebrow_zh": "超薄天花式抽濕機 · UTC 系列",
         "series_eyebrow_en": "Ultra-thin ceiling dehumidifier · UTC Series",
         "tag_zh": "一級能源", "tag_en": "GRADE 1",
-        "headline_zh": "200mm 超薄。香港一級能源標籤。",
-        "headline_en": "200 mm slim. Hong Kong Grade 1 Energy Label.",
-        "sub_zh": "細小空間的精準抽濕。200mm 超薄機身，39 dB(A) 比安靜對話更輕，獲香港一級能源標籤認證。適合主人房、儲物室及衣帽間。",
-        "sub_en": "Precision dehumidification for small spaces. 200 mm ultra-slim body, 39 dB(A) operation quieter than a hushed conversation, Hong Kong Grade 1 Energy Label certified. Ideal for master bedrooms, store rooms, and walk-in closets.",
-        "quick": [("適用面積", "Coverage", "200-400 sq ft"), ("抽濕量", "Capacity", "20 L/day"), ("噪音", "Noise", "39 dB(A)"), ("厚度", "Thickness", "200 mm")],
+        "headline_zh": "201 mm 超薄。香港一級能源標籤。",
+        "headline_en": "201 mm slim. Hong Kong Grade 1 Energy Label.",
+        "sub_zh": "細小空間的精準抽濕。201 mm 超薄機身，39 dB(A) 比安靜對話更輕，獲香港一級能源標籤認證。適合主人房、儲物室及衣帽間。",
+        "sub_en": "Precision dehumidification for small spaces. 201 mm ultra-slim body, 39 dB(A) operation quieter than a hushed conversation, Hong Kong Grade 1 Energy Label certified. Ideal for master bedrooms, store rooms, and walk-in closets.",
+        "quick": [("適用面積", "Coverage", "200-400 sq ft"), ("抽濕量", "Capacity", "20 L/day"), ("噪音", "Noise", "39 dB(A)"), ("厚度", "Thickness", "201 mm")],
         "specs": [
             ("型號", "Model", "DBA-UTC20"),
             ("類型", "Type", "超薄天花式抽濕機 / Ultra-thin ceiling dehumidifier"),
@@ -265,16 +267,83 @@ PRODUCTS = [
             ("運作噪音 (3m)", "Noise level (3m)", "39 dB(A)"),
             ("靜壓", "Static pressure", "80 Pa"),
             ("額定 / 最大功率", "Rated / Max power", "196 W / 300 W"),
-            ("尺寸 (L × W × H)", "Dimensions (L × W × H)", "865 × 376 × 200 mm"),
+            ("尺寸 (L × W × H)", "Dimensions (L × W × H)", "865 × 376 × 201 mm"),
             ("重量", "Weight", "28 kg"),
             ("電源", "Power supply", "220-240V / 50Hz"),
-            ("水泵揚程", "Drain pump head", "1.8 m"),
+            ("水泵揚程", "Drain pump head", "1.4 m"),
             ("出/入風口", "Air outlet/inlet", "⌀146 mm"),
             ("冷媒", "Refrigerant", "R134a / 230 g"),
             ("殺菌", "Sterilisation", "UV-C 紫外線 / UV-C lamp"),
             ("通訊", "Connectivity", "WiFi App + RS485 Modbus"),
         ],
-        "related": ["DBA-UTC68", "DBA-UTC120", "DBA-GEC30V"],
+        "related": ["DBA-UTC22", "DBA-UTC68", "DBA-UTC120"],
+    },
+    {
+        "sku": "DBA-UTC22",
+        "image": "ceiling-dba-utc22-1.jpg",
+        "catalogue": "https://www.dba.hk/products/ceiling-mounted-dehumidifier-dba-utc22-ultra-thin",
+        "series_eyebrow_zh": "超薄天花式抽濕機 · UTC 系列",
+        "series_eyebrow_en": "Ultra-thin ceiling dehumidifier · UTC Series",
+        "tag_zh": "一級能源", "tag_en": "GRADE 1",
+        "headline_zh": "201 mm 超薄。香港一級能源標籤。",
+        "headline_en": "201 mm slim. Hong Kong Grade 1 Energy Label.",
+        "sub_zh": "細小空間的精準抽濕。201 mm 超薄機身，37 dB(A)，22 公升 / 日，獲香港一級能源標籤。適合睡房、細單位及小型辦公室。",
+        "sub_en": "Precision dehumidification for small spaces. 201 mm ultra-slim body, 37 dB(A), 22 L/day, with the Hong Kong Grade 1 Energy Label. For bedrooms, compact homes, and small offices.",
+        "quick": [("適用面積", "Coverage", "200-400 sq ft"), ("抽濕量", "Capacity", "22 L/day"), ("噪音", "Noise", "37 dB(A)"), ("厚度", "Thickness", "201 mm")],
+        "specs": [
+            ("型號", "Model", "DBA-UTC22"),
+            ("類型", "Type", "超薄天花式抽濕機 / Ultra-thin ceiling dehumidifier"),
+            ("能源標籤", "Energy label", "香港一級 / Hong Kong Grade 1"),
+            ("抽濕量 (30°C 80% RH)", "Capacity (30°C 80% RH)", "22 L / day"),
+            ("抽濕量 (26.7°C 60% RH)", "Capacity (26.7°C 60% RH)", "11 L / day"),
+            ("風量", "Airflow", "220 CMH"),
+            ("適用面積", "Coverage", "200-400 sq ft"),
+            ("運作噪音 (3m)", "Noise level (3m)", "37 dB(A)"),
+            ("靜壓", "Static pressure", "80 Pa"),
+            ("額定 / 最大功率", "Rated / Max power", "198 W / 330 W"),
+            ("尺寸 (L × W × H)", "Dimensions (L × W × H)", "865 × 376 × 201 mm"),
+            ("重量", "Weight", "27 kg"),
+            ("電源", "Power supply", "220-240V / 50Hz"),
+            ("水泵揚程", "Drain pump head", "1.4 m"),
+            ("出/入風口", "Air outlet/inlet", "⌀146 mm"),
+            ("冷媒", "Refrigerant", "R290 / 100 g"),
+            ("殺菌", "Sterilisation", "UV-C 紫外線 / UV-C lamp"),
+            ("通訊", "Connectivity", "WiFi App + RS485 Modbus"),
+        ],
+        "related": ["DBA-UTC20", "DBA-UTC55", "DBA-UTC68"],
+    },
+    {
+        "sku": "DBA-UTC55",
+        "image": "ceiling-dba-utc55-1.jpg",
+        "catalogue": "https://www.dba.hk/products/ceiling-mounted-dehumidifier-dba-utc55-ultra-thin",
+        "series_eyebrow_zh": "超薄天花式抽濕機 · UTC 系列",
+        "series_eyebrow_en": "Ultra-thin ceiling dehumidifier · UTC Series",
+        "tag_zh": None, "tag_en": None,
+        "headline_zh": "中型住宅。一台分送多個房間。",
+        "headline_en": "Mid-size homes. One unit, several rooms.",
+        "sub_zh": "適合中型住宅、別墅及小型商用樓層。238 mm 機身，55 公升 / 日，600 CMH，46 dB(A)。WiFi App + RS485 BMS 標配。",
+        "sub_en": "For mid-size homes, villas, and small commercial floors. 238 mm body, 55 L/day, 600 CMH, 46 dB(A). WiFi App and RS485 BMS standard.",
+        "quick": [("適用面積", "Coverage", "800-1,000 sq ft"), ("抽濕量", "Capacity", "55 L/day"), ("風量", "Airflow", "600 CMH"), ("噪音", "Noise", "46 dB(A)")],
+        "specs": [
+            ("型號", "Model", "DBA-UTC55"),
+            ("類型", "Type", "超薄天花式抽濕機 / Ultra-thin ceiling dehumidifier"),
+            ("抽濕量 (30°C 80% RH)", "Capacity (30°C 80% RH)", "55 L / day"),
+            ("抽濕量 (26.7°C 60% RH)", "Capacity (26.7°C 60% RH)", "30 L / day"),
+            ("風量", "Airflow", "600 CMH"),
+            ("適用面積", "Coverage", "800-1,000 sq ft"),
+            ("運作噪音 (3m)", "Noise level (3m)", "46 dB(A)"),
+            ("靜壓", "Static pressure", "100 Pa"),
+            ("額定 / 最大功率", "Rated / Max power", "700 W / 930 W"),
+            ("尺寸 (L × W × H)", "Dimensions (L × W × H)", "970 × 436 × 238 mm"),
+            ("重量", "Weight", "38 kg"),
+            ("電源", "Power supply", "220-240V / 50Hz"),
+            ("水泵揚程", "Drain pump head", "1.4 m"),
+            ("出/入風口", "Air outlet/inlet", "⌀146 mm"),
+            ("冷媒", "Refrigerant", "R32 / 300 g"),
+            ("殺菌", "Sterilisation", "UV-C 紫外線 / UV-C lamp"),
+            ("通訊", "Connectivity", "WiFi App + RS485 Modbus"),
+        ],
+        "related": ["DBA-UTC22", "DBA-UTC68", "DBA-UTC120"],
     },
     {
         "sku": "DBA-UTC68",
@@ -300,13 +369,14 @@ PRODUCTS = [
             ("尺寸 (L × W × H)", "Dimensions (L × W × H)", "1,010 × 500 × 240 mm"),
             ("重量", "Weight", "42 kg"),
             ("電源", "Power supply", "220-240V / 50Hz"),
-            ("水泵揚程", "Drain pump head", "1.8 m"),
+            ("水泵揚程", "Drain pump head", "1.4 m"),
             ("出/入風口", "Air outlet/inlet", "⌀146 mm"),
             ("冷媒", "Refrigerant", "R410A / 600 g"),
             ("殺菌", "Sterilisation", "UV-C 紫外線 / UV-C lamp"),
             ("通訊", "Connectivity", "WiFi App + RS485 Modbus"),
         ],
-        "related": ["DBA-UTC20", "DBA-UTC120", "DBA-GEC50V"],
+        "catalogue": "https://www.dba.hk/products/dba-utc68",
+        "related": ["DBA-UTC20", "DBA-UTC55", "DBA-UTC120"],
     },
     {
         "sku": "DBA-UTC120",
@@ -332,13 +402,14 @@ PRODUCTS = [
             ("尺寸 (L × W × H)", "Dimensions (L × W × H)", "1,075 × 746 × 310 mm"),
             ("重量", "Weight", "64 kg"),
             ("電源", "Power supply", "220-240V / 50Hz"),
-            ("水泵揚程", "Drain pump head", "1.8 m"),
+            ("水泵揚程", "Drain pump head", "1.4 m"),
             ("出/入風口", "Air outlet/inlet", "⌀196 mm"),
             ("冷媒", "Refrigerant", "R410A / 900 g"),
             ("殺菌", "Sterilisation", "UV-C 紫外線 / UV-C lamp"),
             ("通訊", "Connectivity", "WiFi App + RS485 Modbus"),
         ],
-        "related": ["DBA-UTC68", "DBA-GEC110V", "DBA-THC50"],
+        "catalogue": "https://www.dba.hk/products/dba-utc120",
+        "related": ["DBA-UTC55", "DBA-UTC68", "DBA-UTC22"],
     },
     # ===== GEC (Commercial Ceiling) — kept from earlier =====
     {
@@ -521,15 +592,15 @@ PAGE = """<!DOCTYPE html>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{sku} · {series_eyebrow_en} | ERV.hk</title>
   <meta name="description" content="{sku} — {sub_en}" />
-  <link rel="canonical" href="https://www.erv.hk/products/{slug}.html" />
-  <link rel="alternate" hreflang="zh-Hant" href="https://www.erv.hk/products/{slug}.html" />
-  <link rel="alternate" hreflang="en" href="https://www.erv.hk/products/{slug}.html?lang=en" />
+  <link rel="canonical" href="https://erv.hk/products/{slug}.html" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://erv.hk/products/{slug}.html" />
+  <link rel="alternate" hreflang="en" href="https://erv.hk/products/{slug}.html?lang=en" />
 
   <meta property="og:type" content="product" />
   <meta property="og:title" content="{sku} — ERV.hk" />
   <meta property="og:description" content="{sub_en}" />
-  <meta property="og:url" content="https://www.erv.hk/products/{slug}.html" />
-  <meta property="og:image" content="https://www.erv.hk/images/{image}" />
+  <meta property="og:url" content="https://erv.hk/products/{slug}.html" />
+  <meta property="og:image" content="https://erv.hk/images/{image}" />
 
   <script type="application/ld+json">{{
   "@context": "https://schema.org",
@@ -539,16 +610,16 @@ PAGE = """<!DOCTYPE html>
   "brand": {{"@type": "Brand", "name": "DBA"}},
   "manufacturer": {{"@type": "Organization", "name": "Debiasia Green Technology (HK) Co. Ltd.", "url": "https://www.dba.hk"}},
   "category": "{series_eyebrow_en}",
-  "image": "https://www.erv.hk/images/{image}",
+  "image": "https://erv.hk/images/{image}",
   "sku": "{sku}"
   }}</script>
   <script type="application/ld+json">{{
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    {{"@type": "ListItem", "position": 1, "name": "ERV.hk", "item": "https://www.erv.hk/"}},
-    {{"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.erv.hk/#products"}},
-    {{"@type": "ListItem", "position": 3, "name": "{sku}", "item": "https://www.erv.hk/products/{slug}.html"}}
+    {{"@type": "ListItem", "position": 1, "name": "ERV.hk", "item": "https://erv.hk/"}},
+    {{"@type": "ListItem", "position": 2, "name": "Products", "item": "https://erv.hk/#products"}},
+    {{"@type": "ListItem", "position": 3, "name": "{sku}", "item": "https://erv.hk/products/{slug}.html"}}
   ]
   }}</script>
 
